@@ -1,0 +1,1720 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>MGMT 3410 · Negotiation Atlas</title><style>
+:root{--ink:#25352e;--muted:#64736b;--paper:#fbfaf5;--panel:#fffefb;--line:#e2e4d9;--green:#286856;--gold:#e3b550}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif;font-size:14px}button,input,select{font:inherit}button{cursor:pointer;color:inherit;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 12px}button:hover{border-color:var(--green)}button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #e3b550;outline-offset:2px}button.active{background:var(--green);color:white;border-color:var(--green)}header{display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid var(--line);gap:16px;background:var(--panel)}.eyebrow{letter-spacing:.14em;text-transform:uppercase;font-size:10px;font-weight:750;color:var(--green)}h1{font-size:24px;line-height:1.1;margin:5px 0}header p{margin:0;color:var(--muted);font-size:12px}.header-right{display:flex;gap:10px;align-items:center}.progress{width:125px}.progress b{font-size:12px}.track{height:5px;background:#e8e9e1;border-radius:5px;margin-top:5px;overflow:hidden}.track div{background:var(--green);height:100%}.controls{padding:10px 18px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);background:var(--panel)}.search{position:relative;flex:1;min-width:180px;max-width:360px}.search input{width:100%;border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:#f7f7f1}.results{position:absolute;top:100%;left:0;right:0;max-height:340px;overflow:auto;background:white;z-index:12;border:1px solid var(--line);border-radius:10px;box-shadow:0 12px 28px #18392a20}.results button{display:block;width:100%;text-align:left;border:none;border-radius:0;border-bottom:1px solid var(--line);padding:10px}.results small{display:block;color:var(--muted);margin-top:3px}select{border:1px solid var(--line);border-radius:9px;background:white;padding:8px 10px;color:var(--ink)}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 365px;height:calc(100dvh - 136px);min-height:500px}.map-area{position:relative;min-width:0;overflow:hidden;background:radial-gradient(#b9c6b5 0.65px,transparent 0.65px);background-size:22px 22px}.map-top{position:absolute;top:12px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;gap:5px;z-index:2;pointer-events:none}.map-top>*{pointer-events:auto}.map-top span{font-size:11px;background:#fbfaf5eb;border-radius:7px;padding:8px;color:var(--muted)}.map-top select{max-width:56%}#map{width:100%;height:100%;touch-action:none;user-select:none;display:block;cursor:grab}#map.drag{cursor:grabbing}#map .node{cursor:pointer}#map .node rect,#map .node circle{transition:filter .12s}#map .node:hover rect,#map .node:hover circle{filter:brightness(1.07)}.map-bottom{position:absolute;bottom:14px;left:14px;right:14px;display:flex;align-items:center;justify-content:space-between;gap:10px;pointer-events:none}.map-bottom>*{pointer-events:auto}.map-bottom .legend{background:#fbfaf5eb;padding:7px 9px;color:var(--muted);border-radius:8px;font-size:11px}.zoom{display:flex;gap:4px;align-items:center}.zoom button{font-size:16px;min-width:33px;padding:5px 9px}.detail{background:var(--panel);border-left:1px solid var(--line);overflow:auto;padding:22px 20px 35px;overscroll-behavior:contain}.detail h2{font-size:23px;line-height:1.2;margin:10px 0 4px}.detail h3{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin:21px 0 7px}.detail p{line-height:1.7;margin:7px 0 0}.detail .cn{font-size:16px;color:var(--muted);margin:3px 0 12px}.scope{font-size:11px;background:#f0f1e7;border-radius:5px;padding:4px 7px;display:inline-block;margin:3px 3px 3px 0}.stars{color:#b3832b;font-size:13px}.related{display:flex;flex-wrap:wrap;gap:6px}.related button{text-align:left;font-size:12px;padding:7px 9px}.source{font-size:12px;color:var(--muted);overflow-wrap:anywhere;background:#f3f3eb;border-radius:8px;padding:10px;line-height:1.6}.source b{color:var(--ink)}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}.actions select{flex:1;min-width:130px}.domain-list{display:grid;gap:7px;margin-top:16px}.domain-list button{text-align:left;display:flex;align-items:center;gap:10px}.dot{width:11px;height:11px;border-radius:50%;flex:none}.domain-list small{color:var(--muted);margin-left:auto}.notice{font-size:12px;color:var(--muted);line-height:1.6;border-top:1px solid var(--line);padding-top:12px;margin-top:20px}.section-card{background:#f5f5ed;padding:12px;border-radius:9px}.source-list{font-size:12px;overflow-wrap:anywhere}.source-list p{margin:6px 0}.mobile-hint{display:none}dialog{border:1px solid var(--line);border-radius:12px;max-width:min(680px,94vw);max-height:85dvh;color:var(--ink);padding:22px;overflow:auto}dialog::backdrop{background:#23352e66}dialog h2{margin-top:0}#compareGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}#compareGrid h3{font-size:16px}#compareGrid p{font-size:13px;line-height:1.6}#compareGrid select{width:100%;margin-bottom:10px}@media(max-width:800px){header{padding:12px 14px}.header-right{gap:5px}h1{font-size:20px}.progress{width:72px}.controls{padding:8px;gap:5px}.controls button,.controls select{font-size:12px;padding:7px}.search{max-width:none;flex-basis:100%}.workspace{height:auto;min-height:0;display:block}.map-area{height:62dvh;min-height:360px}.detail{border-left:none;border-top:1px solid var(--line);overflow:visible;padding:18px 16px 30px}.map-bottom .legend{max-width:55%;font-size:10px}.mobile-hint{display:inline}.header-right #full{display:none}#compareGrid{grid-template-columns:1fr}.map-top span{max-width:44%;font-size:10px}}@media(min-width:801px){body{height:100dvh;display:flex;flex-direction:column;overflow:hidden}header,.controls{flex:none}.workspace{height:auto;flex:1;min-height:0}.map-area,.detail{min-height:0}}@media print{header,.controls,.map-area,.actions{display:none}.workspace{display:block;height:auto}.detail{overflow:visible;border:none}}
+</style></head><body><header><div><div class="eyebrow">Course atlas / 2026</div><h1>Negotiation <span style="color:#286856">· MGMT 3410</span></h1><p>Final · Dec 7, 2026 · Cumulative / Post-midterm emphasis</p></div><div class="header-right"><div class="progress"><b id="progressText">0 / 92 mastered</b><div class="track"><div id="progressBar"></div></div></div><button id="full" title="Full screen">⛶</button></div></header>
+<div class="controls"><div class="search"><input id="search" placeholder="搜尋概念、英文、案例…" aria-label="搜尋概念"><div id="results" class="results" hidden></div></div><select id="scope" aria-label="考試範圍"><option value="all">All · 全部</option><option value="M">Midterm</option><option value="P">Post-midterm</option><option value="S">Supplement · L03</option></select><select id="statusFilter" aria-label="複習進度"><option value="all">All progress</option><option value="unseen">未溫習</option><option value="review">需重溫</option><option value="mastered">已掌握</option><option value="bookmark">Bookmarks</option></select><button id="cross">關聯線</button><button id="compare">Compare</button><button id="sources">Sources</button><button id="backup">進度備份</button></div>
+<div class="workspace"><div class="map-area"><div class="map-top"><button id="home">⌂ 全覽</button><select id="domainSelect" aria-label="知識分類"></select><span id="mapHint">點擊分類 → 展開概念</span></div><svg id="map" viewBox="0 0 1200 820" aria-label="Interactive radial negotiation mind map"><g id="world"></g></svg><div class="map-bottom"><div class="legend">● 主題分支 · ★ 收藏 · ✓ 掌握 <span class="mobile-hint"> · 雙指縮放</span></div><div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="fit" aria-label="Reset zoom">100%</button><button id="plus" aria-label="Zoom in">+</button></div></div></div><aside class="detail" id="detail" aria-live="polite"></aside></div>
+<dialog id="modal"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px"><h2 id="modalTitle"></h2><button id="closeModal">✕</button></div><div id="modalBody"></div></dialog>
+<script id="knowledge" type="application/json">{
+  "domains": [
+    {
+      "id": "01",
+      "title": "Fundamentals",
+      "cn": "談判本質",
+      "color": "#B27E37"
+    },
+    {
+      "id": "02",
+      "title": "Preparation",
+      "cn": "準備與決策",
+      "color": "#397EAE"
+    },
+    {
+      "id": "03",
+      "title": "Claiming Value",
+      "cn": "爭取價值",
+      "color": "#C07846"
+    },
+    {
+      "id": "04",
+      "title": "Creating Value",
+      "cn": "創造價值",
+      "color": "#2F8A78"
+    },
+    {
+      "id": "05",
+      "title": "Styles & Trust",
+      "cn": "風格與信任",
+      "color": "#6B79A8"
+    },
+    {
+      "id": "06",
+      "title": "Psychology",
+      "cn": "心理與偏誤",
+      "color": "#A65E78"
+    },
+    {
+      "id": "07",
+      "title": "Disputes & Power",
+      "cn": "爭議與權力",
+      "color": "#976E4D"
+    },
+    {
+      "id": "08",
+      "title": "Contexts",
+      "cn": "情境應用",
+      "color": "#507F91"
+    },
+    {
+      "id": "09",
+      "title": "Culture & Identity",
+      "cn": "文化與身份",
+      "color": "#9273A8"
+    },
+    {
+      "id": "10",
+      "title": "AI-assisted Negotiation",
+      "cn": "人機協作",
+      "color": "#367F86"
+    },
+    {
+      "id": "11",
+      "title": "Coalitions",
+      "cn": "多方談判",
+      "color": "#758D47"
+    }
+  ],
+  "nodes": [
+    {
+      "domain": "01",
+      "id": "nature",
+      "scope": "M",
+      "priority": 2,
+      "title": "Nature of Negotiation",
+      "cn": "談判本質",
+      "definition": "Two or more parties with different preferences need to reach a joint decision.",
+      "explain": "談判涉及不同利益、互相影響、Interdependence、Mutual Adjustment，以及心理與觀感管理。談判者需要 people skills 和 number skills，不能只依賴數字。",
+      "case": "Introduction：Science (Mind)、Heart (Emotions)、Art of Negotiation；感受及關係也是結果的一部分。",
+      "source": "S01I 13–19",
+      "related": [
+        "interdependence",
+        "errors"
+      ]
+    },
+    {
+      "domain": "01",
+      "id": "interdependence",
+      "scope": "M",
+      "priority": 3,
+      "title": "Interdependence & Mutual Adjustment",
+      "cn": "相互依賴與調整",
+      "definition": "Each party's outcome depends on the other party's actions.",
+      "explain": "Distributive 情境的目標互相衝突；Integrative 情境可共同創造單獨無法取得的價值。雙方隨對方行動調整，面對 Dilemma of Honesty（透露多少真相）及 Dilemma of Trust（相信對方多少）。",
+      "case": "不能只執行自己的預定策略；要因應對方資訊和行為調整。",
+      "source": "S01I 15–17",
+      "related": [
+        "distributive",
+        "integrative",
+        "trust"
+      ]
+    },
+    {
+      "domain": "01",
+      "id": "errors",
+      "scope": "M",
+      "priority": 3,
+      "title": "Common Negotiation Errors",
+      "cn": "四種常見錯誤",
+      "definition": "Leaving money on the table; settling for too little; walking away; agreement bias.",
+      "explain": "Leaving money on the table＝未發掘共同利益；Winner's curse＝過早接受太少；Walking away＝放棄可行有利協議；Agreement bias＝接受比替代方案更差的條件。達成協議不必然成功。",
+      "case": "Yahoo! 停止競價可以是成功；未超越底線。",
+      "source": "S01I 6; S06 37",
+      "related": [
+        "batna",
+        "pareto",
+        "auctions"
+      ]
+    },
+    {
+      "domain": "01",
+      "id": "learning",
+      "scope": "M",
+      "priority": 2,
+      "title": "Faulty Feedback & Learning",
+      "cn": "學習與回饋",
+      "definition": "Experience alone may reinforce poor negotiation behaviour.",
+      "explain": "Faulty feedback：不知道改用別的策略會有甚麼結果；Satisficing：接受尚可結果便停止；Excessive optimizing：追求最佳而一無所得；Self-reinforcing incompetence：經驗強化錯誤方法。",
+      "case": "有效學習需 Comparison of outcomes、Comparison of approaches、Experimentation、Discussion。",
+      "source": "S01I 4–8",
+      "related": [
+        "errors",
+        "target"
+      ]
+    },
+    {
+      "domain": "01",
+      "id": "myths",
+      "scope": "M",
+      "priority": 1,
+      "title": "Negotiation Myths",
+      "cn": "六個迷思",
+      "definition": "Negotiation is not necessarily fixed-sum, innate, or intuition-driven.",
+      "explain": "講義列出六個迷思：fixed-sum、need to be tough、good negotiators are born、experience is a great teacher、good negotiators take risks、rely on intuition。",
+      "case": "以準備、分析與有回饋的練習取代單純強硬或直覺。",
+      "source": "S01I 7–8",
+      "related": [
+        "learning",
+        "fixedpie"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "batna",
+      "scope": "B",
+      "priority": 3,
+      "title": "BATNA",
+      "cn": "最佳替代方案",
+      "definition": "Best Alternative to a Negotiated Agreement: the best course of action if negotiation fails.",
+      "explain": "BATNA 是行動而非金額，是判斷協議與談判權力的基礎。先列出 alternatives，選最佳；談判前及期間都可改善；研究對方的 BATNA。",
+      "case": "Texoil：興建新油站 $675,000；Sally：Berkeley MBA；R&S：Printables；Print Perfect：Montblanc。",
+      "source": "S01C 13–24; S03 9–18; L10 24–27; L12 21–23",
+      "related": [
+        "rp",
+        "power",
+        "dynamic",
+        "linked"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "rp",
+      "scope": "B",
+      "priority": 3,
+      "title": "Reservation Point (RP)",
+      "cn": "底線",
+      "definition": "The maximum or minimum acceptable term based on the BATNA.",
+      "explain": "買方最高願付；賣方最低願收。將 BATNA 與目前方案的價值差異調整，不能直接將 BATNA 的金額當底線。多議題要比較整體 package，包含 switching relationship costs。",
+      "case": "Texoil：675k − 100k minimart − 75k modern pumps = 500k。Sally：USC 22k − Berkeley 15k = 7k scholarship；父母要求 10k 不是底線。",
+      "source": "S01C 9–24; S03 12–18; L10 24–27; EX1 1–2",
+      "related": [
+        "batna",
+        "zopa",
+        "target",
+        "scoring"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "zopa",
+      "scope": "B",
+      "priority": 3,
+      "title": "Bargaining Zone / ZOPA",
+      "cn": "可達成協議區間",
+      "definition": "The area between both parties' reservation points.",
+      "explain": "單一價格：買家最高價 ≥ 賣家最低價才存在可接受價格；負面 ZOPA 不應強行成交，先核實真正底線及探索其他議題。Positive ZOPA 不保證成交。",
+      "case": "Texoil：賣家真正 RP 400k、夢想 553k、買方 500k；實際區間 400–500k。Alpha-Beta 有正面區間仍難達協議。",
+      "source": "S01C 11–12; S03 13–24; L08 2–5",
+      "related": [
+        "rp",
+        "bridging",
+        "culture"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "target",
+      "scope": "M",
+      "priority": 3,
+      "title": "Target / Aspiration",
+      "cn": "理想目標",
+      "definition": "A challenging goal that motivates further negotiation beyond the reservation point.",
+      "explain": "Target 可促使談判者爭取更多；不是硬性接受界線。Dangerous targets：執著目標而錯過優於 BATNA 的協議。",
+      "case": "Sally 的 target 為 15k scholarship，RP 為 7k；沒有達到 15k 不等於應拒絕。",
+      "source": "S01C 25–26,39; S03 14; EX1 1–2",
+      "related": [
+        "rp",
+        "envelope",
+        "errors"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "envelope",
+      "scope": "M",
+      "priority": 3,
+      "title": "Negotiation Envelope",
+      "cn": "個人談判設定",
+      "definition": "Bottom line — Target — Opening offer.",
+      "explain": "講義建議 Target 設於 bottom line 與 opening offer 中間。賣家及求職者向高價方向、買家反方向。不是保證成交價的公式。",
+      "case": "講義 salary example：24k bottom line、26k target、28k opening。",
+      "source": "S01C 27–32; L03 26–28",
+      "related": [
+        "target",
+        "anchor",
+        "rp"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "prep",
+      "scope": "B",
+      "priority": 3,
+      "title": "Preparation & Scenario Planning",
+      "cn": "談判準備",
+      "definition": "Research both parties, identify alternatives and priorities, and prepare possible responses.",
+      "explain": "列出己方和對方的 issues，排序、估算 BATNA/RP、設定 target；研究 true decision maker、common ground、potential problems 及 possible trades；預演不同對方反應。",
+      "case": "L03 Moms.com 強調 preparation、BATNA、bottom line、trade；求職先研究市場及 employer BATNA。",
+      "source": "S04A 16–23; S04B 13,27; L03 22–24; L12 21–23",
+      "related": [
+        "batna",
+        "scoring",
+        "info"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "scoring",
+      "scope": "B",
+      "priority": 3,
+      "title": "Scoring Sheet & Package Evaluation",
+      "cn": "評分表與整體價值",
+      "definition": "Use relative scores to compare options and entire multi-issue packages.",
+      "explain": "分數絕對大小不重要，內部及跨議題相對一致才重要。列 issues、options、weights，合計 package value 與 BATNA 比較；檢查權重是否反映真實利益及 switching costs。",
+      "case": "Student Project 分數：Adrian Time 440、Completion 140；Sydney Time 140、Completion 440。R&S 要核實 AI 權重，不能只看價格。",
+      "source": "S02I 19–33,46; L10 11–32",
+      "related": [
+        "trade",
+        "aiworkflow",
+        "rp"
+      ]
+    },
+    {
+      "domain": "02",
+      "id": "dynamic",
+      "scope": "B",
+      "priority": 3,
+      "title": "Dynamic BATNA",
+      "cn": "動態替代方案",
+      "definition": "The best alternative can change as circumstances and information change.",
+      "explain": "市場訊號、新機會、對方行動都可能改變替代方案價值。新條件真的發生後才更新 BATNA 和 RP；不能提前假設。",
+      "case": "Yahoo! 留意 FTC 延遲、HotJobs 及其他可能機會；L12 建議談判期間持續改善 alternatives。",
+      "source": "S06 30–38; L12 21–23",
+      "related": [
+        "batna",
+        "rp",
+        "auctions"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "distributive",
+      "scope": "M",
+      "priority": 3,
+      "title": "Distributive Negotiation",
+      "cn": "分配現有價值",
+      "definition": "Negotiation over how to divide fixed resources.",
+      "explain": "資源固定，一方多得則另一方少得；但在正面 ZOPA 內雙方均可優於替代方案，教授稱 more win vs. less win。與 integrative 可並存。",
+      "case": "Coffee Contract：價格談判，了解對方底線可用來爭取更好的分配。",
+      "source": "S01C 6–24",
+      "related": [
+        "integrative",
+        "zopa",
+        "anchor"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "anchor",
+      "scope": "M",
+      "priority": 3,
+      "title": "Anchoring & First Offer",
+      "cn": "錨定效應與開價",
+      "definition": "A first offer can influence the subsequent bargaining range.",
+      "explain": "有合理資訊時先開價；資訊非常差時先蒐集。Opening offer 應 high but reasonable（買方合理偏低）。講義指最終結果常接近雙方 opening 中間，並非保證。",
+      "case": "Moms.com 討論不同文化對 reasonable anchor 的理解。",
+      "source": "S01C 27–32; L03 26–28",
+      "related": [
+        "envelope",
+        "krunch",
+        "concession"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "krunch",
+      "scope": "M",
+      "priority": 2,
+      "title": "Krunch",
+      "cn": "要求改善報價",
+      "definition": "Signal that the offer is not good enough without immediately conceding.",
+      "explain": "例如 “Can you give me a better number?” 先促使對方改善，避免立即單方面讓步。講義建議 early and often，但不要令人厭煩。",
+      "case": "收到較差 offer，先表達不足，再觀察對方反應。",
+      "source": "S01C 33; L03 29",
+      "related": [
+        "anchor",
+        "concession"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "concession",
+      "scope": "M",
+      "priority": 3,
+      "title": "Pattern of Concessions",
+      "cn": "讓步規律",
+      "definition": "Track the number and size of concessions; make progressively smaller concessions.",
+      "explain": "較早可作較大讓步，接近 target 時逐步縮小；低於 target 時更小。記錄雙方幅度與次數。不要讓對方明顯識別刻意的 pattern。",
+      "case": "在有整合潛力時，不要只逐項讓步，改用 package trades。",
+      "source": "S01C 34–35; L03 30–31",
+      "related": [
+        "target",
+        "trade",
+        "leadership"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "chicken",
+      "scope": "M",
+      "priority": 2,
+      "title": "Chicken",
+      "cn": "最後通牒策略",
+      "definition": "A final bluff intended to force acceptance.",
+      "explain": "雙方若都不退讓，可能 no agreement。對方使用 Chicken 時先 ignore、downplay、reword，依靠準備判斷真實情況；反用 Chicken 為最後手段。",
+      "case": "Coffee Contract：走出談判桌的 bluff 可能使有利協議失敗。",
+      "source": "S01C 36–38",
+      "related": [
+        "threat",
+        "ices",
+        "errors"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "bogey",
+      "scope": "M",
+      "priority": 2,
+      "title": "Bogey & Nibble",
+      "cn": "假議題與最後加碼",
+      "definition": "Bogey pretends a low-priority issue matters; nibbling asks for extra value near closure.",
+      "explain": "Bogey 可假裝不想要 compatible issue 再交換其他條件，可能損害信任。Nibble 是接近結束時再索取小利益；求職講義提醒避免，Harborco 則討論 deadline 情境。",
+      "case": "Hayden 假裝不希望去 NYC，但其實雙方都想在 NYC。",
+      "source": "S04B 9–10,45; L11 48",
+      "related": [
+        "trade",
+        "trust",
+        "stupidtime"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "threat",
+      "scope": "P",
+      "priority": 3,
+      "title": "Threats & Costs",
+      "cn": "威脅與代價",
+      "definition": "Threats use adverse consequences to influence a counterpart; they are usually ineffective.",
+      "explain": "短期可能改善分配，但會損害 relationship、implementation、誘發 payback。較可能有效：己方有更高 power、未來關係及執行不重要、對方能 save face。",
+      "case": "Iris 公開表示可轉移生意，使 John 失面；Viking 威脅可能導致雙輸。",
+      "source": "L10 63–67; L12 34–36",
+      "related": [
+        "ices",
+        "payback",
+        "power",
+        "face"
+      ]
+    },
+    {
+      "domain": "03",
+      "id": "ices",
+      "scope": "P",
+      "priority": 3,
+      "title": "ICES Framework",
+      "cn": "有效威脅的四項特徵",
+      "definition": "Interests, Credible, Exact, Save Face.",
+      "explain": "I：評估雙方成本與利益；C：有能力及意願履行；E：說清行動、時間、對方如何避免；S：為對方保留有尊嚴的退路，並維持自身可信度。",
+      "case": "不要將 E 誤記為 Escalation；有效設計也不保證成功。",
+      "source": "L10 63–64; L12 35–36",
+      "related": [
+        "threat",
+        "face",
+        "anger",
+        "payback"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "integrative",
+      "scope": "M",
+      "priority": 3,
+      "title": "Integrative Negotiation",
+      "cn": "創造價值",
+      "definition": "Increase resources or joint benefits by addressing underlying interests.",
+      "explain": "不是單純友善、平分或妥協；要實際增加 joint value。合作、時間及長期關係本身不保證有整合結果。Claiming 和 Creating 均重要。",
+      "case": "Student Project：利用不同 priority 交換，而非每項取中間。",
+      "source": "S02I 9–16,41–46",
+      "related": [
+        "distributive",
+        "trade",
+        "pareto"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "positions",
+      "scope": "B",
+      "priority": 3,
+      "title": "Positions vs. Interests",
+      "cn": "立場與真正利益",
+      "definition": "Positions are stated demands; interests are underlying wants and needs.",
+      "explain": "問 why，了解雙方真正需要，甚至對方未清楚意識到的利益。只爭論位置容易固定在價格；找出 interests 才能增加方案。",
+      "case": "Texoil：油站售價背後是航海夢想、旅行成本及回來工作；Viking：合約爭議背後是現金、投資與生存。",
+      "source": "S02I 16,34–35; S03 28; L12 29–31",
+      "related": [
+        "trade",
+        "info",
+        "irp"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "trade",
+      "scope": "B",
+      "priority": 3,
+      "title": "Issue Trading",
+      "cn": "議題交換",
+      "definition": "Trade away low-priority issues in exchange for high-priority issues.",
+      "explain": "兩種機會：不同 interests 或對同一議題給予不同 weights。Unbundle、add issues、discover preferences、make package deals；講義鼓勵 trade to extremes。",
+      "case": "Student Project 的 Time/Completion：各取中間均 290；10 hours + 10th 令兩人各 440。",
+      "source": "S02I 15–33; L03 7–15; L10 27–32",
+      "related": [
+        "scoring",
+        "differences",
+        "package",
+        "culturaltrade"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "differences",
+      "scope": "B",
+      "priority": 3,
+      "title": "Sources of Differences",
+      "cn": "差異是價值來源",
+      "definition": "Find differences, prioritize them, and trade.",
+      "explain": "Texoil 列舉 priorities、competencies、time horizons、costs of capital、forecasts and expectations、risk attitudes、tax opportunities、performance measures。文化、世代及聯盟利益也可成為交換來源。",
+      "case": "不要把所有差異視為衝突；先找相對重要性。",
+      "source": "S03 30; L08 38–39; L10 62; L11 34–35",
+      "related": [
+        "trade",
+        "contingent",
+        "culturaltrade",
+        "dilemma"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "addissues",
+      "scope": "B",
+      "priority": 3,
+      "title": "Identify & Add Issues",
+      "cn": "增加議題",
+      "definition": "Introduce additional issues that matter to one or both parties.",
+      "explain": "找出己方及對方更多議題，排序及交換，增加原本不存在的交易機會。Add Resources 則增加可供分配的資源。",
+      "case": "Moms.com 加入 Juniors，買方願付 20k/episode、賣方 10k/episode，帶來共同價值。R&S 增加 office wraps 與 face。",
+      "source": "S02I 25,40; L03 13–15; L10 31–32",
+      "related": [
+        "trade",
+        "bridging",
+        "culturaltrade"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "compensation",
+      "scope": "M",
+      "priority": 2,
+      "title": "Non-specific Compensation & Cost Cutting",
+      "cn": "補償與降低成本",
+      "definition": "Compensate the other party on another issue, or reduce the cost of a concession.",
+      "explain": "Non-specific compensation：讓一方取得所需，另一方在不直接相關議題獲補償。Cost cutting：降低一方滿足另一方要求所需承擔的成本。",
+      "case": "Texoil：探索燃油、信貸、未來工作等非單純售價方案。",
+      "source": "S02I 40; S03 31–44",
+      "related": [
+        "addissues",
+        "bridging",
+        "trade"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "bridging",
+      "scope": "B",
+      "priority": 3,
+      "title": "Bridging",
+      "cn": "重新設計方案",
+      "definition": "Find a creative option satisfying both parties' main underlying interests.",
+      "explain": "重新構思衝突，擴大解決方案範圍；不是在原立場中單純折衷。可能將表面負面 ZOPA 轉為可行整體方案。",
+      "case": "Texoil 以油站交易加旅行與工作安排；Moms.com 處理不同 ratings 預期。",
+      "source": "S03 22–44; L03 16–21",
+      "related": [
+        "zopa",
+        "positions",
+        "contingent"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "contingent",
+      "scope": "S",
+      "priority": 3,
+      "title": "Contingent Contracts",
+      "cn": "條件式合約",
+      "definition": "Build an agreement on different predictions of future events.",
+      "explain": "對未來預測不同，讓條件隨實際結果變化。Expected value = Σ(probability × payoff)。可降低風險、提供誘因、處理部分信任問題、揭露不誠實。",
+      "case": "Moms.com：低收視率 buyer 得 rebate，高收視率 buyer 付 surcharge。原學生版數值留白。",
+      "source": "L03 16–21; S02I 40",
+      "related": [
+        "differences",
+        "bridging",
+        "trust"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "pareto",
+      "scope": "M",
+      "priority": 3,
+      "title": "Pareto Efficiency & Pyramid",
+      "cn": "帕累托效率與三層協議",
+      "definition": "No feasible alternative makes at least one party better off without making another worse off.",
+      "explain": "Level 1 mutual settlement；Level 2 demonstrably superior settlement；Level 3 Pareto-optimal。可有多個有效方案，不代表平均分配。只優於 BATNA 或感覺良好不足以證明整合雙贏。",
+      "case": "Trade 後若雙方仍可同時提升，就未到有效邊界。",
+      "source": "S02I 12–14,42–44",
+      "related": [
+        "integrative",
+        "trade",
+        "errors"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "package",
+      "scope": "B",
+      "priority": 3,
+      "title": "Package Deals vs. Issue-by-issue",
+      "cn": "整體方案與逐項談判",
+      "definition": "Negotiate multiple issues simultaneously to enable trade-offs.",
+      "explain": "先易後難可建信任；先難後易可清除障礙；同時處理多議題利於 trade，但更複雜。以整體 package 比較，不要逐項永久鎖死。",
+      "case": "R&S：折衷 $9k、20 POS、2-day response、Good vs. trade $10k、5 POS、1-hour response、Exceptional；學生版分數未給。",
+      "source": "S02I 25,33; S04B 44; L10 30–32",
+      "related": [
+        "scoring",
+        "trade",
+        "leadership"
+      ]
+    },
+    {
+      "domain": "04",
+      "id": "culturaltrade",
+      "scope": "P",
+      "priority": 3,
+      "title": "Cultural & Non-monetary Value",
+      "cn": "文化與非金錢價值",
+      "definition": "Differences in cultural and generational priorities can create integrative potential.",
+      "explain": "Face、formality、equality、future relationships 等都可成為議題。給予對方重視而己方成本低的尊重，可維持關係並探索其他交易。",
+      "case": "Iris 希望 complimentary wraps；John 重視 face。Alpha-Beta 差異可成為 trades 的來源。",
+      "source": "L08 38–39; L10 31–32,61–62",
+      "related": [
+        "face",
+        "differences",
+        "trade"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "styles",
+      "scope": "M",
+      "priority": 3,
+      "title": "Five Negotiating Styles",
+      "cn": "五種談判風格",
+      "definition": "Styles vary along assertiveness and cooperativeness.",
+      "explain": "Red Competing：高自我低他人；Silver Collaborating：雙高；Blue Compromising：中間；Yellow Avoiding：雙低；Green Accommodating：低自我高他人。沒有一種風格永遠最好。",
+      "case": "有整合潛力且有信任宜 collaborating；緊急或權力優勢可 competing；時間壓力可 compromising；情緒升溫可 avoiding；自己錯或對方更重視可 accommodating。",
+      "source": "S02S 3–15; L03 34–37",
+      "related": [
+        "matrix",
+        "trust",
+        "groupstrategy"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "matrix",
+      "scope": "M",
+      "priority": 3,
+      "title": "Situational Matrix",
+      "cn": "情境矩陣",
+      "definition": "Match negotiating style to conflict over stakes and future relationship importance.",
+      "explain": "高衝突高關係 Balanced Concerns：Collaboration > Compromise；低衝突高關係 Relationships：Accommodation > Collaboration > Compromise；高衝突低關係 Transactions：Competition > Collaboration > Compromise；雙低 Tacit Coordination：Avoidance > Accommodation > Compromise。",
+      "case": "Joint venture、work team、house sale、highway intersection 分別示範四象限。",
+      "source": "S02S 7–8; L03 36",
+      "related": [
+        "styles",
+        "power",
+        "rapport"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "info",
+      "scope": "B",
+      "priority": 3,
+      "title": "Information Search & Probing",
+      "cn": "提問與資訊搜尋",
+      "definition": "Ask and listen to discover BATNAs, reservation points and underlying interests.",
+      "explain": "Preparation、perspective taking、probe about needs and future use；要明白對方可能自己也不清楚 interests。用 strategic disclosure 與多個 offers 促進資訊交換。",
+      "case": "Moms.com 的付款時間成本可能是另一方不知道的利益。",
+      "source": "S02I 34–40,46; L03 22–23",
+      "related": [
+        "positions",
+        "trust",
+        "mso",
+        "ambiguity"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "trust",
+      "scope": "B",
+      "priority": 3,
+      "title": "Trust & Strategic Disclosure",
+      "cn": "信任與策略披露",
+      "definition": "Trust enables information exchange but creates vulnerability.",
+      "explain": "Behave trustworthily；逐步建立信任，謹慎披露，不要因過度信任而被利用。若對方不信任，難以取得真實資訊與整合結果。",
+      "case": "AI trust experiment：創造價值需要承擔對方不回報的風險。",
+      "source": "S01I 17; S02I 36–38,46; L10 34–48",
+      "related": [
+        "interdependence",
+        "aitrust",
+        "info"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "mso",
+      "scope": "B",
+      "priority": 3,
+      "title": "Multiple Simultaneous Offers",
+      "cn": "同時提出多個方案",
+      "definition": "Offer two or three options differing on one or two assessable dimensions.",
+      "explain": "觀察對方反應，以最受歡迎的方案繼續討論；可獲得偏好資訊及促進信任。",
+      "case": "Viking 可用 multiple offers 協助由敵對談判轉向利益。",
+      "source": "S02I 38; L12 38",
+      "related": [
+        "info",
+        "package",
+        "intervention"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "pss",
+      "scope": "B",
+      "priority": 3,
+      "title": "Post-settlement Settlement",
+      "cn": "協議後再協商",
+      "definition": "After an initial agreement, seek a better settlement with the right to revert.",
+      "explain": "可引入第三方；任何一方不接受新協議都可以回到原協議。原協議是安全保障，促進剩餘 integrative potential 搜尋。",
+      "case": "Viking 講義建議 PSS 減少錯失機會的 regret。",
+      "source": "S02I 39; L12 12",
+      "related": [
+        "pareto",
+        "regret",
+        "trust"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "rapport",
+      "scope": "B",
+      "priority": 3,
+      "title": "Rapport & Relationship",
+      "cn": "融洽與關係",
+      "definition": "Build and preserve rapport before, during and after negotiation.",
+      "explain": "求職關係影響未來工作及升遷；爭議中 rapport 降低 anger、提高合作；考慮對方一週或一月後是否仍滿意。",
+      "case": "不要因短期利益破壞日後 implementation。",
+      "source": "S04B 18–25; L12 10–12",
+      "related": [
+        "anger",
+        "payback",
+        "job"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "virtual",
+      "scope": "M",
+      "priority": 2,
+      "title": "Zoom Negotiation",
+      "cn": "線上談判",
+      "definition": "An impoverished environment relative to face-to-face interaction.",
+      "explain": "優點：遠距、分享複雜資料、降低部分地位差距、情緒安全、筆記。缺點：非語言訊號及眼神接觸不足、誤解難發現、信任較難建立、分心與競爭行為。",
+      "case": "講義建議看 camera；Dispute + Zoom 令建立信任更難。",
+      "source": "S05 30–41",
+      "related": [
+        "trust",
+        "rapport",
+        "dispute"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "silence",
+      "scope": "P",
+      "priority": 2,
+      "title": "Silence & Unilateral Concessions",
+      "cn": "沉默與單方面讓步",
+      "definition": "Silence may have cultural and strategic meaning.",
+      "explain": "Alphans 透過提案感到掌控，Betans 用沉默使對方焦躁甚至自行讓步。不要單憑沉默推定不信任或拒絕。",
+      "case": "Alpha-Beta：先確認文化意義，不要為填補沉默而不斷讓步。",
+      "source": "L08 7–17",
+      "related": [
+        "culture",
+        "concession",
+        "ambiguity"
+      ]
+    },
+    {
+      "domain": "05",
+      "id": "ambiguity",
+      "scope": "P",
+      "priority": 3,
+      "title": "Ambiguity & Misinterpretation",
+      "cn": "模糊與誤解",
+      "definition": "Unclear limits, opportunities and behaviour create room for biased interpretation.",
+      "explain": "減少 ambiguity，確認對方意思、用具體資訊，避免過早負面歸因。跨文化、性別與世代差異可相互作用。",
+      "case": "Iris 誤讀 John 邀請資深人士參與；兩方都帶有自我與文化假設。",
+      "source": "L10 55–57,65–67; L08 16–18",
+      "related": [
+        "gender",
+        "biases",
+        "info",
+        "culture"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "anxiety",
+      "scope": "M",
+      "priority": 3,
+      "title": "Anxiety & Advice",
+      "cn": "焦慮與建議",
+      "definition": "Anxious negotiators make weaker offers, respond faster, and accept poor advice more readily.",
+      "explain": "焦慮降低信心，較快接受低質 offer、早退出、較易接受有 conflict of interest 的建議。Preparation、experience、comfortable setting、support crew、outside expert 可減少焦慮。",
+      "case": "求職者可想像為他人談判，避免將薪酬等同自我價值。",
+      "source": "S04A 3–7",
+      "related": [
+        "anger",
+        "prep",
+        "job"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "fixedpie",
+      "scope": "M",
+      "priority": 3,
+      "title": "Myth of the Fixed Pie",
+      "cn": "固定餅迷思",
+      "definition": "The mistaken assumption that parties' interests must conflict directly.",
+      "explain": "過度集中分配，忽略 compatible issues、tradeoffs、低估對方讓步價值，導致 leaving money on the table。",
+      "case": "多議題 Student Project 若每項折衷，可能錯過雙方更高分。",
+      "source": "S02I 27",
+      "related": [
+        "integrative",
+        "trade",
+        "errors"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "biases",
+      "scope": "B",
+      "priority": 3,
+      "title": "Perceptual Biases",
+      "cn": "觀感與認知偏誤",
+      "definition": "Partisan perspectives distort interpretation of information and counterpart behaviour.",
+      "explain": "Selective perception、Egocentrism、Self-serving bias、Confirmation trap：選擇支持己方的解讀及證據；資訊不對稱及競爭取向也妨礙 perspective taking。Perception 不一定等同 truth。",
+      "case": "Brookside、Viking 雙方都相信自己有道理；Alpha-Beta 將文化行為解讀成敵意。",
+      "source": "S01I 19; S03 29; S05 7; L12 16; L08 16",
+      "related": [
+        "culture",
+        "irp",
+        "ambiguity"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "escalation",
+      "scope": "M",
+      "priority": 3,
+      "title": "Escalation of Commitment",
+      "cn": "承諾升級",
+      "definition": "Increasing commitment beyond the point justified by rational decision-making.",
+      "explain": "持續投入已超越合理界線；當解決方法反覆失敗、問題已變或愈來愈可能失敗時應重新評估。成因包括 sunk costs、impression management、saving face、一致性及焦慮。",
+      "case": "競價超過原 RP；不是每種 persistence 都不理性。",
+      "source": "S06 9–18,27–29",
+      "related": [
+        "sunk",
+        "fever",
+        "stupidtime",
+        "face"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "sunk",
+      "scope": "M",
+      "priority": 3,
+      "title": "Sunk Costs",
+      "cn": "沉沒成本",
+      "definition": "Past costs that cannot be recovered should not determine future action.",
+      "explain": "決策應以 current and future costs and benefits 為準，不因已花時間、金錢或努力而繼續接受不合理條件。",
+      "case": "Yahoo! 放棄 Headhunter，不因之前投入而提高到超越底線。",
+      "source": "S06 14,37–40",
+      "related": [
+        "escalation",
+        "batna",
+        "stupidtime"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "fever",
+      "scope": "M",
+      "priority": 3,
+      "title": "Auction Fever",
+      "cn": "拍賣狂熱",
+      "definition": "Escalation of commitment in auctions driven by rivalry, time pressure and public attention.",
+      "explain": "The Perfect Storm：Rivalry + Time Pressure + Spotlight。情緒影響理性，winning 取代 economic outcome。預設及遵守底線、減少競爭和壓力、引入能停止決策的人、分散權限。",
+      "case": "Travelexis：多買家競價使賣方獲利。",
+      "source": "S06 15–18,27–29,39–41",
+      "related": [
+        "escalation",
+        "auctions",
+        "stupidtime"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "prospect",
+      "scope": "M",
+      "priority": 3,
+      "title": "Prospect Theory & Framing",
+      "cn": "前景理論與框架",
+      "definition": "Risk averse in gains; risk seeking in losses under uncertainty (typical tendency).",
+      "explain": "同一結果相對 reference point 可變成 gain 或 loss。Gain frame 較謹慎及較願妥協，loss frame 較冒險、較用 hardball。",
+      "case": "確定 +500 vs 50% +1000；確定 −500 vs 50% −1000；兩者期望值相同但選擇傾向不同。",
+      "source": "S06 19–22",
+      "related": [
+        "fever",
+        "anger",
+        "biases"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "anger",
+      "scope": "P",
+      "priority": 3,
+      "title": "Anger: Effects & Conditions",
+      "cn": "憤怒的影響與條件",
+      "definition": "Anger usually reduces integrative outcomes and increases competitive behaviour.",
+      "explain": "增加 power、hardball、拒絕、報復；降低 collaboration、relationship、joint gains。結果可能 no-deal、接近底線、執行差、滿意度低、再談判。較可能有短期效果：distributive、己方強、對方焦慮；關係及執行重要時更有害。",
+      "case": "Viking：對方不生氣也可能因你的 anger 而拒絕 offer。",
+      "source": "L12 5–9",
+      "related": [
+        "anxiety",
+        "angercontrol",
+        "payback",
+        "threat"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "angercontrol",
+      "scope": "P",
+      "priority": 3,
+      "title": "Managing Anger",
+      "cn": "管理憤怒",
+      "definition": "Frame negotiation as cooperative problem-solving rather than a dispute.",
+      "explain": "Build rapport before/during/after；apologize；respond to issue not emotion；do not reciprocate anger；reframe anger as sadness。",
+      "case": "不以敵意回應敵意；轉回未來需要及可行方案。",
+      "source": "L12 10,38–39",
+      "related": [
+        "anger",
+        "rapport",
+        "intervention"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "regret",
+      "scope": "P",
+      "priority": 3,
+      "title": "Disappointment & Regret",
+      "cn": "失望與後悔",
+      "definition": "Bad deals, bullying, anger and missed opportunities can cause later regret.",
+      "explain": "過快完成或憤怒拒絕機會，可能事後後悔；造成 poor implementation 或 renegotiation。提問及 PSS 讓雙方感到已探索所有選項。",
+      "case": "優秀談判者關注對方當下以及一週／一月後是否滿意。",
+      "source": "L12 11–12",
+      "related": [
+        "pss",
+        "payback",
+        "rapport"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "payback",
+      "scope": "P",
+      "priority": 3,
+      "title": "Payback Negotiation",
+      "cn": "報復性談判",
+      "definition": "Use of power or aggression may generate resentment and later retaliation.",
+      "explain": "短期分配優勢 → 對方憤怒或失望 → 報復／不積極執行 → 需要再談判。不能把 immediate outcome 視為全部結果。",
+      "case": "Viking：權力使用可能帶來較佳分配但破壞關係、激發 revenge。",
+      "source": "L12 11–13,25,34–36",
+      "related": [
+        "power",
+        "anger",
+        "regret",
+        "threat"
+      ]
+    },
+    {
+      "domain": "06",
+      "id": "stupidtime",
+      "scope": "P",
+      "priority": 3,
+      "title": "Stupid Time",
+      "cn": "截止前非理性行為",
+      "definition": "Deadline pressure can trigger panic or happy, giddy generosity.",
+      "explain": "Panic：資訊太多、時間不足，接受不理解的壞協議；Happy：快結束而放鬆、已投入太多、不願失敗，免費給出價值。理解 BATNA 和底線推導、準備、延長 deadline、拒絕不明白的急促 deal。",
+      "case": "Harborco 最後投票前易出現兩類行為；不要因截止而接受不明 package。",
+      "source": "L11 45–50",
+      "related": [
+        "fever",
+        "escalation",
+        "sunk",
+        "coalitions"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "dispute",
+      "scope": "B",
+      "priority": 3,
+      "title": "Nature of Disputes",
+      "cn": "爭議談判",
+      "definition": "A prior agreement has broken down and must be renegotiated; a claim is often rejected.",
+      "explain": "與一般 conflict 不同；起始對立、anger、誤解累積、trust 下降、linked BATNAs 常見，較難找到任何協議及整合方案。",
+      "case": "Brookside vs Black；Viking vs WoodCrafters；Print Perfect outsourcing dispute。",
+      "source": "S05 2–4; L12 2–4,13",
+      "related": [
+        "irp",
+        "linked",
+        "anger"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "irp",
+      "scope": "B",
+      "priority": 3,
+      "title": "Interests–Rights–Power",
+      "cn": "利益、權利、權力框架",
+      "definition": "Interests: needs; Rights: legitimate standards; Power: ability to compel.",
+      "explain": "Interests 關注現在及未來 needs、relationship，最易擴大餅；Rights 關注 past contracts/law/fairness；Power 關注 future coercion/winning，可能 resentment。Rights/Power 有時有用但易導致對立。",
+      "case": "教授 Exam 1 sample 問最大化 joint outcomes：不同 interests 的 interests approach。",
+      "source": "S05 15,26–28; L12 29–37; EX1 1",
+      "related": [
+        "rights",
+        "power",
+        "positions",
+        "intervention"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "power",
+      "scope": "B",
+      "priority": 3,
+      "title": "Power & Low-power Strategies",
+      "cn": "談判權力與弱勢策略",
+      "definition": "BATNA is the fundamental source of power; using power can help and hurt.",
+      "explain": "改善己方 BATNA、研究及削弱對方 BATNA；Viking 加入 reframe to values、costs of using power、form a coalition、control process。強權可改善分配但易漏掉整合價值、關係及報復成本。",
+      "case": "不要將法律或財務優勢直接視為 bargaining strength；不要假裝有不存在的 power。",
+      "source": "S05 8–14,29; L12 17–25",
+      "related": [
+        "batna",
+        "linked",
+        "payback",
+        "coalitions"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "linked",
+      "scope": "B",
+      "priority": 3,
+      "title": "Linked BATNAs",
+      "cn": "互相連結的替代方案",
+      "definition": "One party exercising its BATNA can reduce the value of the other's BATNA.",
+      "explain": "兩方的替代方案往往相同（litigation）。弱方破產可能使強方無法收款、聲譽受損；不是所有弱 BATNA 都是力量。",
+      "case": "Brookside 破產令 Black 難收 $4.2m；Viking：Sandy 破產令 Pat 難收 $200k+ 並失投資機會。",
+      "source": "S05 9–14; L12 26–27",
+      "related": [
+        "power",
+        "batna",
+        "brookside",
+        "viking"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "rights",
+      "scope": "P",
+      "priority": 3,
+      "title": "Rights & Power: When to Use",
+      "cn": "何時使用權利或權力",
+      "definition": "Use selectively when interests-based efforts fail or a counterpart refuses to negotiate.",
+      "explain": "適用：拒絕談判、stalled、利益完全對立、接近成交要 positioning、避免被利用；Big Dog 且不重關係、不可能有更佳整合結果。風險：anger、公開承諾、反威脅、難返回 interests。Viking 建議 open with rights, quickly segue into interests。",
+      "case": "先建立合理立場，再迅速談真正需要，避免陷入 rights-based battle。",
+      "source": "S05 28; L12 33–37",
+      "related": [
+        "irp",
+        "threat",
+        "intervention"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "intervention",
+      "scope": "P",
+      "priority": 3,
+      "title": "Process Intervention",
+      "cn": "干預談判過程",
+      "definition": "Redirect an unproductive rights/power process toward interests.",
+      "explain": "Don't reciprocate contentious communication；不獎勵 obstinate behaviour；保持冷靜、不人身攻擊、提問及提供資訊。Mixed message：必要回應同時給合作方案。Label process、paraphrase、active listening、acknowledge without agreement、reinterpret threat、change players、graceful exit。",
+      "case": "Viking：指出繼續爭論誰更有理無助解決問題，再聚焦未來。",
+      "source": "S05 27; L12 38–39",
+      "related": [
+        "angercontrol",
+        "irp",
+        "rights",
+        "info"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "brookside",
+      "scope": "M",
+      "priority": 3,
+      "title": "Brookside vs. Black",
+      "cn": "醫院與資訊系統爭議",
+      "definition": "Legal victory may not produce financial value when BATNAs are linked.",
+      "explain": "Brookside 要避免破產、盡快取得可用 CIMS；Black 要收款、開拓醫療資訊市場、保聲譽、generic software。以 Brookside 為 beta site、軟件/培訓/硬件價格與 delayed payments 探索 integrative solution；需評估時間價值與信用風險。",
+      "case": "避免 hurt-you-more syndrome；Black 需披露 generic software，Brookside 要理解自身弱法律立場。",
+      "source": "S05 5–29",
+      "related": [
+        "linked",
+        "irp",
+        "viking",
+        "bridging"
+      ]
+    },
+    {
+      "domain": "07",
+      "id": "viking",
+      "scope": "P",
+      "priority": 3,
+      "title": "Viking Investments",
+      "cn": "工程合約與付款爭議",
+      "definition": "Pat and Sandy dispute unauthorized contract changes; linked BATNAs alter real bargaining power.",
+      "explain": "Pat 依書面合約；Sandy 指 Fawn 批准及為 Viking 品質利益行事。Pat 要投資機會；Sandy 要避免破產、保團隊及房屋。Sandy 應認識法律弱勢；Pat 應認識破產成本、避免 hurt-you-more；探索 house sale、time for money。",
+      "case": "合法勝訴未必成功；用 interests 取代 rights battle，避免 payback。講義不指定唯一解。",
+      "source": "L12 14–39",
+      "related": [
+        "linked",
+        "irp",
+        "brookside",
+        "payback",
+        "intervention"
+      ]
+    },
+    {
+      "domain": "08",
+      "id": "job",
+      "scope": "M",
+      "priority": 3,
+      "title": "Job Offer Negotiation",
+      "cn": "求職與薪酬談判",
+      "definition": "Evaluate the whole compensation package and preserve future relationships.",
+      "explain": "先收 offer、建立 rapport、討論 non-monetary issues，再談 salary；以 value to company 支持要求。考慮 stock、bonus、training、location、vacation、start date、supervisor 等。取得書面 offer，冷靜比較 BATNA，不急接受。",
+      "case": "Hayden/Riley：比較 SF 替代工作和 NYC 的生活成本、假期、家庭及工作性質。避免 ultimatums、nibble、desperation。",
+      "source": "S04A 3–23; S04B 3–45",
+      "related": [
+        "rp",
+        "rapport",
+        "salary",
+        "trade"
+      ]
+    },
+    {
+      "domain": "08",
+      "id": "salary",
+      "scope": "M",
+      "priority": 2,
+      "title": "Salary Range & Other Offers",
+      "cn": "薪酬區間及其他聘用機會",
+      "definition": "Delay salary negotiation until an offer; reveal alternatives selectively.",
+      "explain": "若對方堅持預期薪酬，問是否已作 offer；否則延遲或提出己方低端與僱主高端重疊的 range。披露其他 offer 應 superior、credible、non-antagonistic、僱主缺乏同樣好替代人選。",
+      "case": "講義：employer 25–30k/月，your range 28–34k/月。低或高於預期仍研究及考慮完整 package。",
+      "source": "S04B 26–45",
+      "related": [
+        "job",
+        "anchor",
+        "batna"
+      ]
+    },
+    {
+      "domain": "08",
+      "id": "auctions",
+      "scope": "M",
+      "priority": 3,
+      "title": "Auctions & Competitive Bidding",
+      "cn": "拍賣與競價",
+      "definition": "One seller with multiple buyers generally benefits from alternatives and competitive bidding.",
+      "explain": "Market imbalance、strong BATNA、competitive bidding、escalation 可令賣方獲較好結果。買方可 opt out、設 RP、爭取 exclusivity/no-shop clause 或合理 exploding offer，避免 bidding wars。",
+      "case": "Travelexis 卖方有多買家；Yahoo! 沒有買到目標但遵守 bottom line。",
+      "source": "S06 6–18,27–40",
+      "related": [
+        "fever",
+        "dynamic",
+        "batna"
+      ]
+    },
+    {
+      "domain": "08",
+      "id": "dealmap",
+      "scope": "M",
+      "priority": 2,
+      "title": "Deal Map & Corporate Acquisition",
+      "cn": "交易圖與企業收購",
+      "definition": "Map key players, their relationships and external parties with significant interests.",
+      "explain": "在 dynamic market 需觀察其他機會及市場訊號，不能只聚焦一個目標。策略清晰使團隊協調、快速行動。",
+      "case": "Yahoo!/SCOUT、CareerBuilder/TravelPlanner、Headhunter/Travelexis，及 FTC 影響其他替代機會。",
+      "source": "S06 31–38",
+      "related": [
+        "dynamic",
+        "auctions",
+        "prep"
+      ]
+    },
+    {
+      "domain": "08",
+      "id": "outsourcing",
+      "scope": "P",
+      "priority": 3,
+      "title": "Outsourcing Negotiation",
+      "cn": "外判談判",
+      "definition": "Often integrative in potential but frequently distributive in practice.",
+      "explain": "品質、時間、規模、溝通和長期合作可 trade；價格敏感、多供應商及薄利令談判只集中 price。",
+      "case": "R&S vs Print Perfect：Iris/John 涉及 dispute、香港文化、gender、generation、face、threats、AI 與 scoring。維持品質要求同時改進溝通，減少公開失面。",
+      "source": "L10 49–71",
+      "related": [
+        "scoring",
+        "culturaltrade",
+        "face",
+        "gender",
+        "threat",
+        "aiworkflow"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "culture",
+      "scope": "P",
+      "priority": 3,
+      "title": "Cross-cultural Negotiation",
+      "cn": "跨文化談判",
+      "definition": "Cultural differences can make agreement difficult even with a large positive bargaining zone.",
+      "explain": "Alpha 模擬文化：individualistic、informal、direct、impatient、emotional、aggressive；Beta：collectivistic、formal、indirect、patient、unemotional、passive。雙方錯讀行為、憤怒及不信任；不是其中一種文化本身較差。",
+      "case": "四議題：royalty、models、units、technology transfer。GE/Hitachi 實際協議約 5–6% royalty；分兩年共六款型號。",
+      "source": "L08 2–17,37–39",
+      "related": [
+        "iceberg",
+        "attribution",
+        "zopa",
+        "adaptation"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "iceberg",
+      "scope": "P",
+      "priority": 3,
+      "title": "Cultural Iceberg",
+      "cn": "文化冰山",
+      "definition": "Visible behaviour is only the surface; invisible values, norms and preconceptions shape it.",
+      "explain": "Visible：behaviour、speech、dress、food、artifacts；Invisible：values、norms、preconceptions。理解行為背後的原因，而不是只記行為。",
+      "case": "沉默可能代表文化規範，而不一定是敵意。",
+      "source": "L08 18",
+      "related": [
+        "culture",
+        "attribution",
+        "silence"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "attribution",
+      "scope": "P",
+      "priority": 3,
+      "title": "Attribution Error & Ethnocentrism",
+      "cn": "歸因錯誤與文化中心主義",
+      "definition": "Misattribute behaviour to the person or judge another culture by one's own standards.",
+      "explain": "Attribution error：忽略情境而責怪對方；Egocentrism：從自身角度理解；Ethnocentrism：以自身文化衡量他者。三者可同時存在。",
+      "case": "Alphans 將 Betans 沉默解讀為不可信；Betans 將直率解讀為無禮。",
+      "source": "L08 7–17,34–39",
+      "related": [
+        "biases",
+        "iceberg",
+        "adaptation"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "dimensions",
+      "scope": "P",
+      "priority": 3,
+      "title": "Six Cultural Dimensions",
+      "cn": "六個文化維度",
+      "definition": "Individualism, power distance, achievement orientation, uncertainty avoidance, time orientation, directness.",
+      "explain": "Individualism 重個人成就/自由 vs collectivism 群體和諧/共識；低 PD egalitarian/bottom-up vs 高 PD hierarchical/top-down；achievement 重表現/競爭 vs nurturing 生活/關係；低 UA 接受風險 vs 高 UA 偏穩定；長期重節儉與堅持 vs 短期當下；direct low-context vs indirect high-context。",
+      "case": "講義 US/HK/PRC：PD low/high/high；ID high/mixed/low；AO high/high/medium；UA low/low/medium；LT low/high/high；directness high/mixed/low。描述群體傾向，非個人定律。",
+      "source": "L08 21–30; L10 53",
+      "related": [
+        "tightness",
+        "face",
+        "adaptation"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "tightness",
+      "scope": "P",
+      "priority": 2,
+      "title": "Cultural Tightness–Looseness",
+      "cn": "文化規範鬆緊",
+      "definition": "Degree to which a culture follows strict or relaxed norms.",
+      "explain": "長期自然災害、飢荒、資源稀缺及戰爭等威脅可能促進較嚴格規範以助生存。不同於 uncertainty avoidance，後者關注不確定性容忍。",
+      "case": "不要用一個文化分數推斷個別談判者。",
+      "source": "L08 32–33",
+      "related": [
+        "dimensions",
+        "adaptation"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "face",
+      "scope": "P",
+      "priority": 3,
+      "title": "Face, Guanxi & Harmony",
+      "cn": "臉、面子、關係與和諧",
+      "definition": "Lian is personal honour/moral character; mian zi is status, prestige and success.",
+      "explain": "Face 涉及被他人尊重。Guanxi＝relationships and personal connections；與 trust、hierarchy、long-term orientation、harmony 相連。公開批評可能失面；尊重及保留退路可促進合作。",
+      "case": "Iris 在 POS 現場公開指出問題及威脅轉移生意，John 可能失面；giving face 可成為低成本 trade。",
+      "source": "L08 20,31; L10 61–67; L12 35",
+      "related": [
+        "culturaltrade",
+        "ices",
+        "anger",
+        "gender"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "gender",
+      "scope": "P",
+      "priority": 3,
+      "title": "Gender, Ambiguity & Gender Triggers",
+      "cn": "性別、模糊及刻板印象",
+      "definition": "Gender alone does not predict negotiation outcomes across deals; ambiguity and triggers can matter.",
+      "explain": "情境不明確＋gender triggers 可能啟動刻板印象。講義研究：maximizing own result 無差異；與他人比較有差異。為自己談薪無差異；女性代表下屬時研究中取得高 18% 薪酬。Agent 代表他人；principal 為己。",
+      "case": "跨文化情境的 ambiguity、age、face、personality 可與 gender expectations 交互。不是普遍性別定律。",
+      "source": "L10 55–57",
+      "related": [
+        "ambiguity",
+        "generations",
+        "face"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "generations",
+      "scope": "P",
+      "priority": 2,
+      "title": "Generational Differences",
+      "cn": "世代差異",
+      "definition": "Generational values may influence expectations around formality, authority and work.",
+      "explain": "講義概括：Boomers 正式、尊重權威、seniority、success；Millennials 較不正式、consultation、autonomy/flexibility、quality of life；Gen Z casual、autonomy、security、digital natives、uniqueness。Gen Alpha 未定。",
+      "case": "Iris/John：age、generation、gender、face 相互作用；不能只以年齡解釋衝突。",
+      "source": "L10 59–62,65–67",
+      "related": [
+        "gender",
+        "face",
+        "ambiguity"
+      ]
+    },
+    {
+      "domain": "09",
+      "id": "adaptation",
+      "scope": "P",
+      "priority": 3,
+      "title": "Cultural Adaptation",
+      "cn": "文化適應",
+      "definition": "Understand differences, communicate across them, and leverage them.",
+      "explain": "Study culture and setting；注意基本談判概念、避免 attribution error 和 ethnocentrism、建立 personal standard；適應增加 liking/trust、降低 cultural distance。找出可 trade 的文化差異。",
+      "case": "Alpha-Beta 教訓：雙方都需理解對方 cognitions，不是要求一方全盤改變。",
+      "source": "L08 34–39",
+      "related": [
+        "culture",
+        "iceberg",
+        "culturaltrade",
+        "trust"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "skill",
+      "scope": "P",
+      "priority": 3,
+      "title": "Skill Leveler vs. Skill Destroyer",
+      "cn": "能力平衡與破壞",
+      "definition": "AI can improve performance, especially for lower-performing workers, but may also harm it.",
+      "explain": "講義 BCG 758 consultants/18 tasks：12.2% more tasks、25.1% faster、40% higher quality（研究特定任務）。在 humans outperform AI、overuse without human application、non-obvious biases 時可造成反效果。",
+      "case": "課堂 AI 準備 62 min vs 人類 115 min；不等於每次結果更好。",
+      "source": "L10 3–7,10,33",
+      "related": [
+        "jagged",
+        "aiworkflow",
+        "ailimits"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "jagged",
+      "scope": "P",
+      "priority": 3,
+      "title": "Jagged Frontier",
+      "cn": "鋸齒狀能力邊界",
+      "definition": "AI can perform extremely well on some tasks and fail subtly or completely on others.",
+      "explain": "不要假設相似任務的能力一致；要檢查工作類型及失敗條件，並由人類判斷。",
+      "case": "R&S AI 能快速整理 scoring，但可能遺漏選項、誤解權重或來源。",
+      "source": "L10 6–7,19–20",
+      "related": [
+        "skill",
+        "aiworkflow",
+        "ailimits"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "centaur",
+      "scope": "P",
+      "priority": 2,
+      "title": "Centaur / Cyborg",
+      "cn": "人機分工與協作",
+      "definition": "The lecture recommends working with AI as a Centaur or Cyborg.",
+      "explain": "講義未逐項定義；複習用區分：Centaur 人與 AI 分工；Cyborg 持續互動修正。共同重點為 human judgment、驗證及避免 overreliance。",
+      "case": "AI 先整理、由人核實，然後迭代；這是複習解釋，非講義正式定義。",
+      "source": "L10 19–20",
+      "related": [
+        "aiworkflow",
+        "jagged"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "aiworkflow",
+      "scope": "P",
+      "priority": 3,
+      "title": "AI Scoring Sheet & Human Validation",
+      "cn": "AI 評分表及人工驗證",
+      "definition": "Use AI to systematize complex data, then critically verify and revise it.",
+      "explain": "提供 role information；產生 issues/options/relative weights；人工檢查遺漏、誤解、價值一致性，再提出明確修正並核實。勿接受 first output。",
+      "case": "Iris：Price 一般重要，但高層語氣及情境影響真正權重；AI 未必識別 subtle emotions 或 source reliability。R&S/PP 各自以 Printables/Montblanc 作 BATNA。",
+      "source": "L10 10–33",
+      "related": [
+        "scoring",
+        "prep",
+        "centaur",
+        "ailimits"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "aitrust",
+      "scope": "P",
+      "priority": 3,
+      "title": "AI, Trust & Satisfaction",
+      "cn": "AI 信任與滿意度",
+      "definition": "AI use may influence trust and satisfaction depending on preparation and counterpart style.",
+      "explain": "課堂結果較混雜：人類未整體降低對 AI 使用者的信任；AI 使用者較不信任他人。好準備＋scoring：滿意度升、信任中度下降；淺層使用：滿意度及信任下降。對手若 collaborative 則可能提高人類信任，competitive 則可能大降。",
+      "case": "不要將初步課堂結果當普遍因果。",
+      "source": "L10 34–38,48",
+      "related": [
+        "trust",
+        "supportive",
+        "styles"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "trustgame",
+      "scope": "P",
+      "priority": 3,
+      "title": "Classic Trust Experiment",
+      "cn": "經典信任實驗",
+      "definition": "Player 1 can keep two tickets or pass them; passing triples them to six.",
+      "explain": "Keep：(2,0)；Pass 後對方 return half：(3,3)，keep all：(0,6)。信任可能創造共同價值但存在被利用風險。未知概率不能因兩種結果而假定各 50%。",
+      "case": "若歸還概率 p，pass 的期望 tickets = 3p；與 keep 2 比較（複習推導，非實驗概率）。",
+      "source": "L10 36–38,41–43",
+      "related": [
+        "trust",
+        "supportive",
+        "aitrust"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "supportive",
+      "scope": "P",
+      "priority": 3,
+      "title": "Supportive AI",
+      "cn": "支持性 AI",
+      "definition": "Supportive AI increased trusting behaviour relative to regular AI in the lecture experiment.",
+      "explain": "Passing rates：自己 AI/對方無 AI 53→62%；自己 AI/對方 AI 55→69%；單純 supportive instructions 無顯著差異。Regular AI 使用與較少信任行為相關。",
+      "case": "9 及 14 個百分點提升，非所有談判的保證。",
+      "source": "L10 41–48",
+      "related": [
+        "trustgame",
+        "aitrust"
+      ]
+    },
+    {
+      "domain": "10",
+      "id": "ailimits",
+      "scope": "P",
+      "priority": 3,
+      "title": "AI Applications & Limitations",
+      "cn": "AI 用途與限制",
+      "definition": "Use AI for preparation, creative solutions, clarification, practice and feedback; do not delegate judgment.",
+      "explain": "Overreliance、simplistic adoption、lack of emotional intelligence、inability to read motives、cultural differences、source reliability 都可造成錯誤。",
+      "case": "Use AI, do not let AI use you；仍要掌握 BATNA、bottom line、interests、trade。",
+      "source": "L10 19–20,69–71",
+      "related": [
+        "skill",
+        "jagged",
+        "aiworkflow"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "coalitions",
+      "scope": "P",
+      "priority": 3,
+      "title": "Multi-party Coalitions",
+      "cn": "多方聯盟",
+      "definition": "Multi-issue, multi-party negotiations often form unstable coalitions.",
+      "explain": "分析誰利益相近、能否阻止協議、聯盟穩定性、對立聯盟及各方強弱。先成為 winning coalition 一員，再最大化個人利益。",
+      "case": "Harborco 六方：Harborco、Environment、Union、Other Ports、DCR、Governor；55 possible agreements = 9 six-way + 46 five-way。",
+      "source": "L11 7–15,50",
+      "related": [
+        "leadership",
+        "blocking",
+        "dilemma",
+        "consensus"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "leadership",
+      "scope": "P",
+      "priority": 3,
+      "title": "Leadership Trap",
+      "cn": "領導者陷阱",
+      "definition": "A coalition leader gives too many concessions to too many members to secure a deal.",
+      "explain": "逐一私下讓步使領導者承擔成本，其他人不知道已有讓步。One-on-one 可取得 confidential information 和建立關係；concessions 應 group session、由領導者協調 network of trades。",
+      "case": "Harborco MBA FT 平均超底線 +5.1；Other Ports +62.3。強勢角色不一定得高分。",
+      "source": "L11 11–15,50",
+      "related": [
+        "coalitions",
+        "concession",
+        "package",
+        "power"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "weakness",
+      "scope": "P",
+      "priority": 3,
+      "title": "Perceived Weakness as Strength",
+      "cn": "表面弱勢成為優勢",
+      "definition": "A party with few important issues may have large trading potential.",
+      "explain": "Environment 只重視 Industry Mix 和 Ecology，Employment、Loan、Compensation 不重要，故可 trade 低優先議題換取環保利益。",
+      "case": "與 Brookside/Viking 不同：Harborco 透過 preference differences，後兩者依賴 linked BATNAs。",
+      "source": "L11 16,50",
+      "related": [
+        "trade",
+        "differences",
+        "linked"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "blocking",
+      "scope": "P",
+      "priority": 3,
+      "title": "Blocking Coalition",
+      "cn": "阻擋聯盟",
+      "definition": "A coalition may be formed to prevent an agreement that conflicts with its interests.",
+      "explain": "Other Ports no deal 得 150。公開 aggressive blocking 容易被其他成員排除；分析反對者的共同利益和投票門檻。若不能維持足夠反對者，評估加入及 exclusion cost。",
+      "case": "講義討論 side deals、支持難以接受的立場、時間與程序干擾；重點是理解其對聯盟的影響。",
+      "source": "L11 20–32,50",
+      "related": [
+        "coalitions",
+        "consensus",
+        "power"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "dilemma",
+      "scope": "P",
+      "priority": 3,
+      "title": "Coalition Dilemma",
+      "cn": "聯盟兩難",
+      "definition": "Similarities bind members; differences enable trades and value creation.",
+      "explain": "只找共通點可能漏掉整合價值；只談差異可能削弱凝聚。Do both：higher-level common goal 與不同具體利益並行。",
+      "case": "Harborco 可用 community quality of life 作共同目標，再 trade ecology、employment、compensation。",
+      "source": "L11 34–37",
+      "related": [
+        "coalitions",
+        "differences",
+        "trade"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "consensus",
+      "scope": "P",
+      "priority": 3,
+      "title": "Consensus vs. Majority Rule",
+      "cn": "共識與多數決",
+      "definition": "Consensus is harder but tends to produce more stable outcomes.",
+      "explain": "Consensus 需較多 compromise、時間及努力；majority 較易形成但接近門檻時少數轉向即可瓦解。穩定來自承諾，不等於投票規則本身。",
+      "case": "6-way vs 5-way；不要把一般多數決的 4/6 當 Harborco 正式規則。",
+      "source": "L11 36–37,50",
+      "related": [
+        "coalitions",
+        "dilemma",
+        "blocking",
+        "voting"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "voting",
+      "scope": "P",
+      "priority": 2,
+      "title": "Voting as Information Mechanism",
+      "cn": "投票作為資訊工具",
+      "definition": "Failed votes can expose obstacles and reveal where proposals need adjustment.",
+      "explain": "投票不只是最終決策；首輪失敗可迫使成員連結議題、建立 multi-issue proposals。不要將講義的「first vote always fail」當所有情境的定律。",
+      "case": "Harborco 從 discussion 和 voting 理解其他人的反對原因。",
+      "source": "L11 33",
+      "related": [
+        "consensus",
+        "package",
+        "blocking"
+      ]
+    },
+    {
+      "domain": "11",
+      "id": "groupstrategy",
+      "scope": "P",
+      "priority": 3,
+      "title": "Mutual, Coalitional & Individual Strategies",
+      "cn": "三種多方談判策略",
+      "definition": "Mutual = create value; coalitional = shared interests; individual = power.",
+      "explain": "Mutual：share interests、consider alternatives、trade、positive relations、expand everyone's value；適合大部分人可受益。Coalitional：seek similar interests、recruit enough、obligations、cohesion/trust；適合資源不足但有共同利益。Individual：high reasonable demand、argue merits、appear unwilling to concede、use power；適合強勢或技巧優勢者。",
+      "case": "三者分別為 integrative、defensive、aggressive strategy；按資源及權力選擇。",
+      "source": "L11 38–44",
+      "related": [
+        "styles",
+        "coalitions",
+        "dilemma",
+        "power"
+      ]
+    }
+  ],
+  "sources": {
+    "S01I": "MGMT3410_F26_S01_Introduction.pdf",
+    "S01C": "MGMT3410_F26_S01_Distributive_CoffeeContract.pdf",
+    "S02I": "MGMT3410_F26_S02_Integrative_Negotiations.pdf",
+    "S02S": "MGMT3410_F26_S02_Negotiating_Style.pdf",
+    "S03": "MGMT3410_F26_S03_Negotiation_Fundamentals_Texoil.pdf",
+    "S04A": "MGMT3410_F26_S04_Job_Offer_Part1.pdf",
+    "S04B": "MGMT3410_F26_S04_Job_Offer_Part2.pdf",
+    "S05": "MGMT3410_F26_S05_Disputes_Brookside.pdf",
+    "S06": "MGMT3410_F26_S06_Travelexis_Auctions_Yahoo.pdf",
+    "L03": "MGMT3410_F26_L03_MomsCom.pdf",
+    "L08": "MGMT3410_F26_L08_AlphaBeta_CrossCultural_Negotiations.pdf",
+    "L10": "MGMT3410_F26_L10_RochatSchmid_PrintPerfect_GenerativeAI.pdf",
+    "L11": "MGMT3410_F26_L11_Coalitions_Harborco.pdf",
+    "L12": "MGMT3410_F26_L12_VikingInvestments_Disputes_Payback.pdf",
+    "EX1": "Exam 1 Sample Questions Answer (available on Oct 13).pdf"
+  },
+  "scopes": {
+    "M": "Midterm",
+    "P": "Post-midterm / extension",
+    "B": "Both / cumulative",
+    "S": "Supplement · L03"
+  }
+}</script>
+<script>
+'use strict';const DATA=JSON.parse(document.getElementById('knowledge').textContent),{domains:D,nodes:N,sources:S,scopes:SC}=DATA;const $=id=>document.getElementById(id), byId=Object.fromEntries(N.map(n=>[n.id,n])), byD=Object.fromEntries(D.map(d=>[d.id,d]));let saved={};try{saved=JSON.parse(localStorage.getItem('mgmt3410-atlas-v1')||'{}')}catch(e){}let states=saved.states||{},marks=new Set(saved.marks||[]),activeDomain=null,selected=null,scope='all',filter='all',links=false,scale=1,tx=0,ty=0;
+const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));function persist(){try{localStorage.setItem('mgmt3410-atlas-v1',JSON.stringify({states,marks:[...marks]}))}catch(e){}progress()}
+function progress(){let num=N.filter(n=>states[n.id]==='mastered').length;$('progressText').textContent=`${num} / ${N.length} mastered`;$('progressBar').style.width=`${num/N.length*100}%`}
+function visible(n){return(scope==='all'||n.scope===scope||(n.scope==='B'&&(scope==='M'||scope==='P')))&&(filter==='all'||(filter==='bookmark'?marks.has(n.id):(states[n.id]||'unseen')===filter))}
+function svgEl(tag,attrs={},parent=$('world')){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);parent.append(e);return e}
+function t(parent,x,y,value,attrs={}){const e=svgEl('text',{x,y,'text-anchor':'middle','font-family':'-apple-system,BlinkMacSystemFont,Segoe UI,PingFang TC,Microsoft JhengHei,sans-serif',...attrs},parent);e.textContent=value;return e}
+function splitLabel(s,limit=21){const words=s.split(' ');let lines=[''];for(let word of words){let i=lines.length-1;if(lines[i]&&(lines[i]+' '+word).length>limit)lines.push(word);else lines[i]+=(lines[i]?' ':'')+word}return lines}
+function line(a,b,c,opts={}){const dx=b.x-a.x,dy=b.y-a.y;return svgEl('path',{d:`M${a.x},${a.y} Q${a.x+dx*.32},${a.y+dy*.72} ${b.x},${b.y}`,fill:'none',stroke:c,'stroke-width':3,'stroke-opacity':.65,...opts})}
+function node(x,y,w,h,color,title,sub,fn,selectedNode=false,tag=''){const g=svgEl('g',{class:'node',tabindex:'0',role:'button','aria-label':title+' '+sub});g.addEventListener('click',fn);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}});svgEl('rect',{x:x-w/2,y:y-h/2,width:w,height:h,rx:15,fill:color,stroke:selectedNode?'#25352e':'#ffffff','stroke-width':selectedNode?4:1.5},g);const ls=splitLabel(title,w>185?26:21);const start=y-(ls.length-1)*9-5;ls.forEach((s,i)=>t(g,x,start+i*18,s,{'font-size':15,'font-weight':700,fill:'#fff'}));t(g,x,start+ls.length*18+1,sub,{'font-size':12,fill:'#fff','fill-opacity':.92});if(tag)t(g,x+w/2-11,y-h/2+16,tag,{'font-size':15,fill:'#fff','font-weight':'bold'});return g}
+function center(x,y,title,sub,fn){const g=svgEl('g',{class:'node',tabindex:'0',role:'button','aria-label':title});g.addEventListener('click',fn);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();fn()}});svgEl('circle',{cx:x,cy:y,r:86,fill:'#e3b550',stroke:'#fff5d6','stroke-width':7},g);const a=splitLabel(title,18);a.forEach((s,i)=>t(g,x,y-14+i*23,s,{'font-size':20,'font-weight':750,fill:'#503d16'}));t(g,x,y+33,sub,{'font-size':12,fill:'#503d16'});return g}
+function view(){ $('world').setAttribute('transform',`translate(${tx} ${ty}) scale(${scale})`);$('fit').textContent=Math.round(scale*100)+'%'}function resetZoom(){scale=1;tx=ty=0;view()}
+function render(){const w=$('world');w.replaceChildren();const root={x:600,y:410};if(!activeDomain){const shown=D.map(d=>({...d,count:N.filter(n=>n.domain===d.id&&visible(n)).length}));const positions=shown.map((d,i)=>({...d,x:600+457*Math.cos(-Math.PI/2+i*2*Math.PI/11),y:410+310*Math.sin(-Math.PI/2+i*2*Math.PI/11)}));positions.forEach(d=>line(root,d,d.color,{'stroke-opacity':d.count?.65:.15}));if(links){let pairs=new Set;N.filter(visible).forEach(n=>n.related.forEach(k=>{let a=n.domain,b=byId[k].domain;if(a!==b&&visible(byId[k]))pairs.add([a,b].sort().join('|'))}));for(const pair of pairs){const [a,b]=pair.split('|').map(k=>positions.find(x=>x.id===k));line(a,b,'#738778',{'stroke-dasharray':'6 8','stroke-width':1,'stroke-opacity':.18})}}positions.forEach(d=>node(d.x,d.y,204,78,d.count?d.color:'#9ca79e',`${d.id} · ${d.title}`,`${d.cn} · ${d.count}`,()=>openDomain(d.id),false));center(600,410,'Negotiation',`${N.filter(visible).length} concepts`,home);$('mapHint').textContent='點擊分類 → 展開概念'}else{const d=byD[activeDomain],ns=N.filter(n=>n.domain===d.id&&visible(n));const count=ns.length;const pos=ns.map((n,i)=>({...n,x:600+445*Math.cos(-Math.PI/2+i*2*Math.PI/Math.max(1,count)),y:410+305*Math.sin(-Math.PI/2+i*2*Math.PI/Math.max(1,count))}));pos.forEach(n=>line(root,n,d.color));if(links){let pairs=new Set;pos.forEach(n=>n.related.forEach(k=>{if(pos.some(p=>p.id===k))pairs.add([n.id,k].sort().join('|'))}));pairs.forEach(pair=>{let [a,b]=pair.split('|').map(k=>pos.find(x=>x.id===k));line(a,b,d.color,{'stroke-width':1.8,'stroke-dasharray':'6 5','stroke-opacity':.45})})}pos.forEach(n=>node(n.x,n.y,230,90,d.color,n.title,n.cn,()=>openConcept(n.id,false),selected===n.id,`${marks.has(n.id)?'★':''}${states[n.id]==='mastered'?'✓':''}`));center(600,410,d.title,`${count} concepts · 全覽`,home);if(!count)t(w,600,550,'此篩選下沒有概念',{'font-size':20,fill:'#64736b'});$('mapHint').textContent='點擊概念 → 詳細筆記'}view();$('domainSelect').value=activeDomain||''}
+function home(){activeDomain=null;selected=null;resetZoom();render();detailHome()}
+function openDomain(id){activeDomain=id;selected=null;resetZoom();render();detailDomain(id)}
+function openConcept(id,jump=true){const n=byId[id];if(!n)return;if(jump&&!visible(n)){$('scope').value='all';$('statusFilter').value='all';scope=filter='all'}if(activeDomain!==n.domain){activeDomain=n.domain;resetZoom()}selected=id;render();detailNode(n);if(innerWidth<=800)$('detail').scrollIntoView({behavior:'smooth',block:'start'})}
+function sourceHtml(n){return n.source.split(';').map(s=>{const [key,...pages]=s.trim().split(' ');return `<div><b>${escape(key)} · PDF pp. ${escape(pages.join(' '))}</b><br>${escape(S[key])}</div>`}).join('<br>')}
+function detailHome(){$('detail').innerHTML=`<div class="eyebrow">Knowledge system · 11 domains</div><h2>從全覽開始</h2><p class="cn">Integrated Final Revision</p><p>中央為 Negotiation，周圍是 11 個概念分類。選取分支、再點擊節點，查看詳細雙語筆記。</p><div class="domain-list">${D.map(d=>`<button data-domain="${d.id}"><span class="dot" style="background:${d.color}"></span>${escape(d.title)}<small>${N.filter(n=>n.domain===d.id&&visible(n)).length}</small></button>`).join('')}</div><div class="notice"><b>Source status</b><br>14 份獨立講義／577 頁；L07、L09 未確認，L03 Moms.com 歸屬未核實（Supplement）。考試 cumulative，重點為期中後；沒有官方權重。★ 為建議複習優先程度。原講義學生版留白未自行補填。</div>`;bindDomains()}
+function bindDomains(){$('detail').querySelectorAll('[data-domain]').forEach(b=>b.onclick=()=>openDomain(b.dataset.domain))}
+function bindNodes(root=$('detail')){root.querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>openConcept(b.dataset.node))}
+function detailDomain(id){const d=byD[id],ns=N.filter(n=>n.domain===id&&visible(n));$('detail').innerHTML=`<div class="eyebrow">Domain ${d.id} · ${ns.length} concepts</div><h2>${escape(d.title)}</h2><p class="cn">${d.cn}</p><p>選擇畫布中的概念，或從下方清單直接進入。</p><div class="domain-list">${ns.map(n=>`<button data-node="${n.id}"><span class="dot" style="background:${d.color}"></span><span>${escape(n.title)}<br><small>${escape(n.cn)}</small></span><small>${marks.has(n.id)?'★ ':''}${states[n.id]==='mastered'?'✓ ':''}${n.scope}</small></button>`).join('')||'沒有符合篩選的節點。'}</div>`;bindNodes()}
+function detailNode(n){let d=byD[n.domain];$('detail').innerHTML=`<div class="eyebrow">${d.id} / ${escape(d.title)}</div><h2>${escape(n.title)}</h2><p class="cn">${escape(n.cn)}</p><span class="scope">${SC[n.scope]}</span><span class="stars">${'★'.repeat(n.priority)}</span><div class="actions"><button id="markNode" aria-pressed="${marks.has(n.id)}">${marks.has(n.id)?'★ 已收藏':'☆ 收藏'}</button><select id="nodeState" aria-label="複習狀態"><option value="unseen">未溫習</option><option value="review">需重溫</option><option value="mastered">已掌握</option></select></div><h3>01 · Core definition</h3><div class="section-card"><b>${escape(n.definition)}</b></div><h3>02 · Mechanism / 底層邏輯</h3><p>${escape(n.explain)}</p><h3>03 · Application / 案例</h3><p>${escape(n.case)}</p><h3>04 · Related concepts</h3><div class="related">${n.related.map(k=>`<button data-node="${k}">${escape(byId[k].title)} ↗</button>`).join('')}</div><h3>05 · Source / 講義頁碼</h3><div class="source">${sourceHtml(n)}</div><div class="notice">英文定義及中文解釋為依講義重整的複習筆記；非教授逐字答案。頁碼為 PDF 頁。原始 PDF 未包含在本工具內。</div>`;bindNodes();$('nodeState').value=states[n.id]||'unseen';$('nodeState').onchange=e=>{states[n.id]=e.target.value;persist();render()};$('markNode').onclick=()=>{marks.has(n.id)?marks.delete(n.id):marks.add(n.id);persist();render();detailNode(n)}}
+function filterChange(){scope=$('scope').value;filter=$('statusFilter').value;if(selected&&!visible(byId[selected]))selected=null;render();selected?detailNode(byId[selected]):activeDomain?detailDomain(activeDomain):detailHome()}
+$('domainSelect').innerHTML='<option value="">All domains</option>'+D.map(d=>`<option value="${d.id}">${d.id} · ${escape(d.title)}</option>`).join('');$('domainSelect').onchange=e=>e.target.value?openDomain(e.target.value):home();$('scope').onchange=$('statusFilter').onchange=filterChange;$('home').onclick=home;$('cross').onclick=()=>{links=!links;$('cross').classList.toggle('active',links);render()};
+function search(){const q=$('search').value.trim().toLowerCase();let r=$('results');if(!q){r.hidden=true;return}const parts=q.split(/\s+/);const matches=N.filter(n=>parts.every(k=>[n.title,n.cn,n.definition,n.explain,n.case,n.source].join(' ').toLowerCase().includes(k))).sort((a,b)=>Number(!`${a.title} ${a.cn}`.toLowerCase().includes(q))-Number(!`${b.title} ${b.cn}`.toLowerCase().includes(q)));r.innerHTML=matches.length?matches.map(n=>`<button data-node="${n.id}">${escape(n.title)} · ${escape(n.cn)}<small>${escape(byD[n.domain].title)} · ${SC[n.scope]}</small></button>`).join(''):'<div style="padding:12px">沒有符合的概念</div>';r.hidden=false;r.querySelectorAll('button').forEach(b=>b.onclick=()=>{$('search').value='';r.hidden=true;openConcept(b.dataset.node)})}$('search').oninput=search;$('search').onkeydown=e=>{if(e.key==='Escape')$('results').hidden=true;if(e.key==='Enter'){let b=$('results').querySelector('button');if(b)b.click()}};document.addEventListener('click',e=>{if(!e.target.closest('.search'))$('results').hidden=true});
+function zoomAt(f,x=600,y=410){let ns=Math.max(.5,Math.min(4,scale*f));tx=x-(x-tx)*ns/scale;ty=y-(y-ty)*ns/scale;scale=ns;view()}
+$('plus').onclick=()=>zoomAt(1.22);$('minus').onclick=()=>zoomAt(1/1.22);$('fit').onclick=resetZoom;const map=$('map');function point(e){const p=map.createSVGPoint();p.x=e.clientX;p.y=e.clientY;return p.matrixTransform(map.getScreenCTM().inverse())}map.addEventListener('wheel',e=>{e.preventDefault();let p=point(e);zoomAt(Math.exp(-e.deltaY*.0012),p.x,p.y)},{passive:false});let pointers=new Map,drag=null,pinch=null;map.addEventListener('pointerdown',e=>{let p=point(e);pointers.set(e.pointerId,p);if(pointers.size===2){let [a,b]=[...pointers.values()];pinch={dist:Math.hypot(a.x-b.x,a.y-b.y),scale,mid:{x:(a.x+b.x)/2,y:(a.y+b.y)/2}};drag=null}else if(!e.target.closest('.node')){drag={x:p.x-tx,y:p.y-ty};map.classList.add('drag');map.setPointerCapture(e.pointerId)}});map.addEventListener('pointermove',e=>{if(!pointers.has(e.pointerId))return;let p=point(e);pointers.set(e.pointerId,p);if(pinch&&pointers.size===2){let[a,b]=[...pointers.values()];let d=Math.hypot(a.x-b.x,a.y-b.y);if(pinch.dist>0){let mid={x:(a.x+b.x)/2,y:(a.y+b.y)/2};zoomAt((pinch.scale*d/pinch.dist)/scale,mid.x,mid.y)}}else if(drag){tx=p.x-drag.x;ty=p.y-drag.y;view()}});function stop(e){pointers.delete(e.pointerId);drag=null;pinch=null;map.classList.remove('drag')};map.addEventListener('pointerup',stop);map.addEventListener('pointercancel',stop);map.addEventListener('pointerleave',e=>{if(!map.hasPointerCapture(e.pointerId))stop(e)});
+function modal(title,body){$('modalTitle').textContent=title;$('modalBody').innerHTML=body;$('modal').showModal()}$('closeModal').onclick=()=>$('modal').close();$('sources').onclick=()=>modal('Source register',`<p>14 original lecture decks / 577 PDF pages + Exam 1 sample. L07/L09 未核實；L03 是補充。原始講義未打包。</p><div class="source-list">${Object.entries(S).map(([k,v])=>`<p><b>${k}</b> · ${escape(v)}</p>`).join('')}</div><p>Scope：M = Midterm；P = Post-midterm / extension；B = cumulative concept present across stages；S = L03 supplement。講義引用頁碼是 PDF page。優先度為複習建議，並非考試權重。</p>`);
+$('compare').onclick=()=>{const options=N.map(n=>`<option value="${n.id}">${escape(n.title)}</option>`).join('');modal('Concept comparison',`<div id="compareGrid"><div><select id="ca" aria-label="First concept">${options}</select><div id="cat"></div></div><div><select id="cb" aria-label="Second concept">${options}</select><div id="cbt"></div></div></div>`);function draw(k){let n=byId[$(k).value];$(k+'t').innerHTML=`<h3>${escape(n.title)}</h3><p><b>${escape(n.definition)}</b></p><p>${escape(n.explain)}</p><p>${escape(n.case)}</p><div class="source">${escape(n.source)}</div>`}$('ca').value=selected||'batna';$('cb').value=byId[$('ca').value].related[0]||'rp';$('ca').onchange=()=>draw('ca');$('cb').onchange=()=>draw('cb');draw('ca');draw('cb')};$('full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch(e){modal('Full screen','此瀏覽器不支援全螢幕模式。可使用瀏覽器自身的全螢幕功能。')}};
+$('backup').onclick=()=>{modal('Progress backup',`<p>進度保存在此瀏覽器。換裝置或更改網址前可匯出；匯入會替換目前進度。</p><div class="actions"><button id="exportProgress">Export JSON</button><label>Import JSON <input id="importProgress" type="file" accept="application/json,.json"></label></div><p id="backupMsg"></p>`);$('exportProgress').onclick=()=>{let a=document.createElement('a');let url=URL.createObjectURL(new Blob([JSON.stringify({states,marks:[...marks]},null,2)],{type:'application/json'}));a.href=url;a.download='MGMT3410_progress.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};$('importProgress').onchange=async e=>{try{let f=e.target.files[0];if(!f)return;let x=JSON.parse(await f.text());if(!x.states||typeof x.states!=='object'||!Array.isArray(x.marks))throw Error();states=Object.fromEntries(Object.entries(x.states).filter(([k,v])=>byId[k]&&['unseen','review','mastered'].includes(v)));marks=new Set(x.marks.filter(k=>byId[k]));persist();filterChange();$('backupMsg').textContent='匯入成功'}catch(e){$('backupMsg').textContent='無法讀取有效的進度檔。'}}};progress();home();
+</script></body></html>
